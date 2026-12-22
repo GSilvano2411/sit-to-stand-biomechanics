@@ -25,7 +25,8 @@ hand force,difference_kg,18.3906,5.654,6.366,7.396,188.887,0.0049
 "moments, hands 18% BW",hand_minus_knee_cm,-2.463,0.6974,-0.9801,2.5233,151.311,0.1772
 "moments, hands 18% BW",hand_minus_hip_cm,32.2256,1.2626,33.8804,2.1186,-4.8844,0.1027
 "moments, hands 18% BW",floor_horizontal_N,-15.7107,17.6785,-38.8528,13.6871,-59.5637,0.0137
-"moments, hands 18% BW",knee_lever_cm,11.9765,3.1533,10.7109,1.3204,11.8154,0.3255
+"moments, hands 18% BW",knee_horizontal_distance_cm,11.9765,3.1533,10.7109,1.3204,11.8154,0.3255
+"moments, hands 18% BW",knee_perpendicular_lever_cm,12.9617,2.3544,12.5908,1.3461,2.9452,0.7109
 "moments, hands 18% BW",knee_from_vertical,0.5258,0.1455,0.5912,0.0853,-11.0676,0.3033
 "moments, hands 18% BW",knee_from_horizontal,0.043,0.0484,0.1048,0.0378,-58.9414,0.0161
 "moments, hands 0% BW",hip_moment,0.9378,0.0639,0.8948,0.0501,4.7992,0.1693
@@ -41,6 +42,7 @@ hand force,difference_kg,18.3906,5.654,6.366,7.396,188.887,0.0049
 "moments, hands 0% BW",hand_minus_knee_cm,-2.463,0.6974,-0.9801,2.5233,151.311,0.1772
 "moments, hands 0% BW",hand_minus_hip_cm,32.2256,1.2626,33.8804,2.1186,-4.8844,0.1027
 "moments, hands 0% BW",floor_horizontal_N,-15.7107,17.6785,-38.8528,13.6871,-59.5637,0.0137
-"moments, hands 0% BW",knee_lever_cm,10.3852,2.5629,10.7109,1.3204,-3.0416,0.7589
+"moments, hands 0% BW",knee_horizontal_distance_cm,10.3852,2.5629,10.7109,1.3204,-3.0416,0.7589
+"moments, hands 0% BW",knee_perpendicular_lever_cm,11.2055,1.9034,12.5908,1.3461,-11.0031,0.1254
 "moments, hands 0% BW",knee_from_vertical,0.5475,0.1414,0.5912,0.0853,-7.3893,0.4774
 "moments, hands 0% BW",knee_from_horizontal,0.043,0.0484,0.1048,0.0378,-58.9414,0.0161

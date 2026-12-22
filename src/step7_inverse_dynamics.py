@@ -79,8 +79,9 @@ def at(trial, hand_force, when=T_EVAL, **options):
     q = inverse_dynamics(trial, hand_force, **options)
     f = lambda v: np.interp(when, q["t"], v)
     early = q["t"] <= .4
-    # The knee moment is almost all due to the floor force: vertical part x lever arm, and
-    # horizontal part x height of the knee. The rest is weight and inertia of the leg.
+    # The knee moment is almost all due to the floor force: vertical part x horizontal distance to
+    # the knee, and horizontal part x height of the knee. The rest is weight and inertia of the leg.
+    # The perpendicular lever arm of the total floor force combines both parts.
     lever = f(q["knee_xy"][0]) - f(q["ankle"]) * 2 / f(q["floor_y"])
     return dict(hip_moment=f(q["hip"]) / MASS, knee_moment=f(q["knee"]) / MASS, ankle_moment=f(q["ankle"]) / MASS,
                 hip_force_N=f(q["F_hip"]), knee_force_N=f(q["F_knee"]), ankle_force_N=f(q["F_ankle"]),
@@ -88,7 +89,9 @@ def at(trial, hand_force, when=T_EVAL, **options):
                 peak_knee=q["knee"][early].max() / MASS, peak_sum=(q["hip"][early].max() + q["knee"][early].max()) / MASS,
                 hand_minus_knee_cm=100 * f(q["hand_xy"][0] - q["knee_xy"][0]),
                 hand_minus_hip_cm=100 * f(q["hand_xy"][0] - q["hip_xy"][0]),
-                floor_horizontal_N=f(q["floor_x"]), knee_lever_cm=100 * lever,
+                floor_horizontal_N=f(q["floor_x"]), knee_horizontal_distance_cm=100 * lever,
+                knee_perpendicular_lever_cm=100 * (f(q["floor_y"]) * lever - f(q["floor_x"]) * f(q["knee_xy"][1]))
+                / np.hypot(f(q["floor_x"]), f(q["floor_y"])),
                 knee_from_vertical=f(q["floor_y"]) * lever / 2 / MASS,
                 knee_from_horizontal=-f(q["floor_x"]) * f(q["knee_xy"][1]) / 2 / MASS)
 
