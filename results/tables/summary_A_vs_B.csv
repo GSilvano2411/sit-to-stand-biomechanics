@@ -1,0 +1,46 @@
+group,variable,A_mean,A_sd,B_mean,B_sd,change_percent,p_welch
+angles [deg],max_trunk_lean,43.33,3.0149,33.3041,3.3183,30.1043,0.0
+angles [deg],max_hip_flexion,120.4645,3.2675,110.2466,1.3014,9.2682,0.0
+angles [deg],knee_flexion_at_seat_off,98.1835,2.0621,96.4096,1.6962,1.84,0.0908
+center of mass,com_x_at_seat_off_cm,-1.1319,1.2402,-3.1436,1.55,-63.9939,0.0182
+center of mass,peak_forward_velocity,0.4163,0.0421,0.469,0.0646,-11.2347,0.0951
+center of mass,peak_upward_velocity,0.7629,0.054,0.8895,0.0997,-14.239,0.0151
+center of mass,push_off_acceleration,4.4255,0.8486,5.2908,1.0368,-16.3538,0.1058
+center of mass,braking_acceleration,-4.241,0.425,-5.2192,0.7872,-18.7433,0.0167
+hand force,peak_time_s,0.1409,0.0175,0.1834,0.0327,-23.1992,0.0134
+hand force,dial_peak_kg,68.02,3.3507,84.2371,1.7291,-19.2518,0.0
+hand force,feet_kg,56.7071,3.1812,73.3402,1.857,-22.6794,0.0
+hand force,total_kg,75.0977,3.4667,79.7062,7.1213,-5.7819,0.1559
+hand force,difference_kg,18.3906,5.654,6.366,7.396,188.887,0.0049
+"moments, hands 18% BW",hip_moment,0.6533,0.0676,0.8948,0.0501,-26.9965,0.0
+"moments, hands 18% BW",knee_moment,0.5348,0.1109,0.661,0.0896,-19.0913,0.0301
+"moments, hands 18% BW",ankle_moment,0.1493,0.1376,0.2392,0.0921,-37.5743,0.1582
+"moments, hands 18% BW",hip_force_N,188.4214,6.2614,259.1946,7.8029,-27.3051,0.0
+"moments, hands 18% BW",knee_force_N,256.4862,7.2746,330.6865,9.3416,-22.4383,0.0
+"moments, hands 18% BW",ankle_force_N,287.2818,7.3069,361.9806,9.571,-20.6361,0.0
+"moments, hands 18% BW",floor_force_kg,60.425,1.5081,75.5833,1.9373,-20.0551,0.0
+"moments, hands 18% BW",peak_hip,0.6681,0.0704,0.9012,0.0525,-25.8649,0.0
+"moments, hands 18% BW",peak_knee,0.7842,0.0683,0.9467,0.0935,-17.1639,0.003
+"moments, hands 18% BW",peak_sum,1.4523,0.0508,1.8479,0.0672,-21.4072,0.0
+"moments, hands 18% BW",hand_minus_knee_cm,-2.463,0.6974,-0.9801,2.5233,151.311,0.1772
+"moments, hands 18% BW",hand_minus_hip_cm,32.2256,1.2626,33.8804,2.1186,-4.8844,0.1027
+"moments, hands 18% BW",floor_horizontal_N,-15.7107,17.6785,-38.8528,13.6871,-59.5637,0.0137
+"moments, hands 18% BW",knee_lever_cm,11.9765,3.1533,10.7109,1.3204,11.8154,0.3255
+"moments, hands 18% BW",knee_from_vertical,0.5258,0.1455,0.5912,0.0853,-11.0676,0.3033
+"moments, hands 18% BW",knee_from_horizontal,0.043,0.0484,0.1048,0.0378,-58.9414,0.0161
+"moments, hands 0% BW",hip_moment,0.9378,0.0639,0.8948,0.0501,4.7992,0.1693
+"moments, hands 0% BW",knee_moment,0.5566,0.1071,0.661,0.0896,-15.8015,0.0605
+"moments, hands 0% BW",ankle_moment,0.2638,0.1341,0.2392,0.0921,10.2908,0.6828
+"moments, hands 0% BW",hip_force_N,246.2984,6.2797,259.1946,7.8029,-4.9755,0.0047
+"moments, hands 0% BW",knee_force_N,314.3679,7.2896,330.6865,9.3416,-4.9348,0.0031
+"moments, hands 0% BW",ankle_force_N,345.1614,7.3223,361.9806,9.571,-4.6464,0.0029
+"moments, hands 0% BW",floor_force_kg,72.233,1.5081,75.5833,1.9373,-4.4326,0.0033
+"moments, hands 0% BW",peak_hip,0.9693,0.0648,0.9012,0.0525,7.5662,0.0425
+"moments, hands 0% BW",peak_knee,0.7955,0.0667,0.9467,0.0935,-15.9682,0.0047
+"moments, hands 0% BW",peak_sum,1.7649,0.0634,1.8479,0.0672,-4.491,0.0298
+"moments, hands 0% BW",hand_minus_knee_cm,-2.463,0.6974,-0.9801,2.5233,151.311,0.1772
+"moments, hands 0% BW",hand_minus_hip_cm,32.2256,1.2626,33.8804,2.1186,-4.8844,0.1027
+"moments, hands 0% BW",floor_horizontal_N,-15.7107,17.6785,-38.8528,13.6871,-59.5637,0.0137
+"moments, hands 0% BW",knee_lever_cm,10.3852,2.5629,10.7109,1.3204,-3.0416,0.7589
+"moments, hands 0% BW",knee_from_vertical,0.5475,0.1414,0.5912,0.0853,-7.3893,0.4774
+"moments, hands 0% BW",knee_from_horizontal,0.043,0.0484,0.1048,0.0378,-58.9414,0.0161

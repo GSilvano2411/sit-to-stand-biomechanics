@@ -1,0 +1,17 @@
+trial,condition,start_frame,seat_off_frame,end_frame,clock_offset_s,used
+A1,hands on table,643,693,755,2.931,1
+A2,hands on table,764,805,874,-4.678,1
+A3,hands on table,639,680,731,-3.429,1
+A4,hands on table,518,567,625,3.139,1
+A5,hands on table,486,533,601,-2.683,1
+A6,hands on table,637,697,762,0.355,1
+A7,hands on table,327,371,436,0.911,1
+A8,hands on table,375,417,480,-1.604,1
+B1,arms crossed,973,1012,1063,0.0725,1
+B2,arms crossed,489,532,583,-0.521,1
+B3,arms crossed,555,596,637,-0.85,1
+B4,arms crossed,447,523,569,-2.528,1
+B5,arms crossed,328,381,452,2.256,1
+B6,arms crossed,396,436,484,-1.177,1
+B7,arms crossed,448,499,543,1.145,0
+B8,arms crossed,381,422,464,2.547,1

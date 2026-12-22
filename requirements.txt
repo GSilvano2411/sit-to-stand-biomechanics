@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+matplotlib
+# only for step0_mediapipe.py and read_dial.py
+opencv-python
+mediapipe

@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+*.task
+*.mov
+*_annotated.mp4
+*_Scale.mp4
+*_frame1.png
+results/tables/scale_dial_readings_new.csv
