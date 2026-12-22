@@ -76,11 +76,19 @@ points in `data/`. To process a new video:
 python src/step0_mediapipe.py my_video.mov --flip    # --flip if the subject faces left
 ```
 
+## Follow the calculation in Excel
+
+[`excel/Step_by_step_A1.xlsx`](excel/Step_by_step_A1.xlsx) (hands on the table) and
+[`excel/Step_by_step_B1.xlsx`](excel/Step_by_step_B1.xlsx) (arms crossed) contain the whole calculation of one trial with
+visible formulas: pixels, filter, angles, polynomials, center of mass, forces and moments. The sheet `Results` compares
+Excel with Python; they give the same values. To make the workbook of another trial: `python src/make_excel.py B3`.
+
 ## Folders
 
 ```
 data/           MediaPipe points, events, scale readings (see data/README.md)
 src/            analysis, one file per step
+excel/          the calculation of two trials, with formulas
 results/        tables (CSV) and figures (PNG)
 presentation/   final presentation
 docs/           diagrams, photos and the comparison video
